@@ -1,0 +1,48 @@
+// Fonts
+@import url('https://fonts.googleapis.com/css?family=Nunito');
+$font-family-sans-serif: "Nunito", sans-serif;
+
+.text-left {
+  text-align: left;
+}
+.text-center {
+  text-align: center;
+}
+.text-right {
+  text-align: right;
+}
+
+.sheet {
+  font-family: $font-family-sans-serif;
+  pre {
+    white-space: pre-wrap;       /* Since CSS 2.1 */
+    white-space: -moz-pre-wrap;  /* Mozilla, since 1999 */
+    white-space: -pre-wrap;      /* Opera 4-6 */
+    white-space: -o-pre-wrap;    /* Opera 7 */
+    word-wrap: break-word;       /* Internet Explorer 5.5+ */
+  }
+
+  img {
+    max-width: 100%;
+    height: auto;
+    border: 1px solid black;
+  }
+
+  .table {
+    width: 100%;
+  }
+
+  .table-bordered {
+    border: 1px solid black;
+    border-collapse: collapse;
+
+    th, td {
+      border: 1px solid black;
+    }
+  }
+}
+
+code {
+  background: #262c49;
+  color: #62ff00;
+}

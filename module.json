@@ -1,0 +1,15 @@
+{
+    "name": "Crm",
+    "alias": "crm",
+    "description": "",
+    "keywords": [],
+    "priority": 6,
+    "providers": [
+        "Modules\\Crm\\Providers\\CrmServiceProvider"
+    ],
+    "aliases": {},
+    "files": [
+        "Helpers/helpers.php"
+    ],
+    "requires": []
+}

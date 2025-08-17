@@ -1,0 +1,25 @@
+{
+    "name": "nentang/crm",
+    "description": "",
+    "authors": [
+        {
+            "name": "Nền Tảng",
+            "email": "nentangtoituonglai@gmail.com"
+        }
+    ],
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Modules\\Crm\\Providers\\CrmServiceProvider"
+            ],
+            "aliases": {
+
+            }
+        }
+    },
+    "autoload": {
+        "psr-4": {
+            "Modules\\Crm\\": ""
+        }
+    }
+}
