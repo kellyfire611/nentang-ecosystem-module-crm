@@ -128,8 +128,8 @@ class CrmTicketReviewsSeeder extends Seeder
         'responded_by' => ($stars <= 2 && $faker->boolean(70)) ? 1 : null,
         'responded_at' => ($stars <= 2 && $faker->boolean(70)) ? \Carbon\Carbon::parse($ticket->rated_at)->addHours($faker->numberBetween(2, 24)) : null,
         'custom_fields' => null,
-        'created_at' => $ticket->rated_at,
-        'updated_at' => $ticket->rated_at,
+        'created_at' => date('Y-m-d H:i:s'),
+        'updated_at' => date('Y-m-d H:i:s'),
         'created_by_id' => $ticket->customer_id,
       ];
       
